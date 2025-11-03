@@ -1,0 +1,10 @@
+pandas
+numpy
+aiohttp
+fastapi
+uvicorn
+streamlit
+plotly
+statsmodels
+sqlalchemy
+websockets
